@@ -6,7 +6,7 @@ import { INVITATION, GOOGLE_SCRIPT_URL, getGuestDisplayNameFromLocation } from "
 
 
 
-const backgroundMusic = "/Nim Him Sewwa  Romantic Live Violin & Piano Cover  Shahen Thilakaratne.mp3";
+const backgroundMusic = "/Ordinary_Alex-Warren1.mp3";
 const googleScriptUrl = GOOGLE_SCRIPT_URL;
 
 const publicImagePath = (fileName: string) => `/images/${fileName.replaceAll(" ", "%20")}`;
