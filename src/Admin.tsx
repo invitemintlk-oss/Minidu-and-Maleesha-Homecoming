@@ -95,7 +95,7 @@ export default function Admin() {
   const labelClass = "block text-xs font-bold text-[#D4AF37] uppercase tracking-[0.2em]";
 
   return (
-    <div className="min-h-screen bg-[#0A0A0A] px-4 py-8 md:p-12 font-montserrat text-[#E0E0E0]">
+    <div className="h-[100dvh] w-full overflow-y-auto overflow-x-hidden overscroll-contain bg-[#0A0A0A] px-4 py-8 pb-24 md:p-12 font-montserrat text-[#E0E0E0]" style={{ WebkitOverflowScrolling: "touch" }}>
       <div className="max-w-3xl mx-auto bg-[#141414] p-6 md:p-12 rounded-3xl shadow-[0_0_40px_rgba(212,175,55,0.12)] border border-[#D4AF37]/25">
         <h1 className="text-4xl md:text-5xl text-center font-playball text-[#D4AF37] mb-2">
           {INVITATION.couple.groom} & {INVITATION.couple.bride}
